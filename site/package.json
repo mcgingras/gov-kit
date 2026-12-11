@@ -8,10 +8,10 @@
     "preview": "vocs preview"
   },
   "dependencies": {
-    "@types/react": "latest",
-    "react": "latest",
-    "react-dom": "latest",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "typescript": "latest",
-    "vocs": "latest"
+    "vocs": "~1.0.16"
   }
 }
